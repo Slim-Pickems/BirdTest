@@ -21,7 +21,8 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	icon_state = "space"
 	requires_power = TRUE
 	always_unpowered = TRUE
-	dynamic_lighting = DYNAMIC_LIGHTING_DISABLED
+	static_lighting = FALSE
+	base_lighting_alpha = 255
 	power_light = FALSE
 	power_equip = FALSE
 	power_environ = FALSE
@@ -34,17 +35,22 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 
 /area/space/nearstation
 	icon_state = "space_near"
-	dynamic_lighting = DYNAMIC_LIGHTING_IFSTARLIGHT
+	static_lighting = TRUE
+	base_lighting_alpha = 0
+	static_lighting_if_starlight = TRUE
 
 /area/start
 	name = "start area"
 	icon_state = "start"
 	requires_power = FALSE
-	dynamic_lighting = DYNAMIC_LIGHTING_DISABLED
+	static_lighting = FALSE
+	base_lighting_alpha = 255
 	has_gravity = STANDARD_GRAVITY
 
 /area/testroom
 	requires_power = FALSE
+	static_lighting = FALSE
+	base_lighting_alpha = 255
 	name = "Test Room"
 	icon_state = "storage"
 
@@ -52,7 +58,8 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	icon_state = "space"
 	requires_power = TRUE
 	always_unpowered = TRUE
-	dynamic_lighting = DYNAMIC_LIGHTING_DISABLED
+	static_lighting = FALSE
+	base_lighting_alpha = 255
 	power_light = FALSE
 	power_equip = FALSE
 	power_environ = FALSE
@@ -83,7 +90,6 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 // SHIP AREAS //
 
 /area/ship
-	dynamic_lighting = DYNAMIC_LIGHTING_FORCED
 	always_unpowered = FALSE
 	area_flags = VALID_TERRITORY | SHIP_SMOOTHING | NO_RANDOM_LIGHT_BREAKAGE // Loading the same shuttle map at a different time will produce distinct area instances.
 	icon_state = "shuttle"
@@ -185,6 +191,15 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 /area/ship/crew/crewfive
 	name = "Crew Quarters 5"
 
+/area/ship/crew/command
+	name = "Command Quarters"
+
+/area/ship/crew/breakroom
+	name = "Break Room"
+
+/area/ship/crew/breakroom/command
+	name = "Command Break Room"
+
 /area/ship/crew/specialized
 	name = "???"
 
@@ -228,6 +243,21 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 /area/ship/crew/dorm/commad
 	name = "Command Quarters"
 
+/area/ship/crew/dorm/commad/affairs
+	name = "Internal Affairs Agent's Quarters"
+
+/area/ship/crew/dorm/commad/cmo
+	name = "Chief Medical Officer's Quarters"
+
+/area/ship/crew/dorm/commad/cmo/director
+	name = "Medical Director's Quarters"
+
+/area/ship/crew/dorm/commad/hos
+	name = "Head of Security's Quarters"
+
+/area/ship/crew/dorm/commad/hos/director
+	name = "Security Director's Quarters"
+
 /area/ship/crew/toilet
 	name = "Restroom"
 	icon_state = "toilet"
@@ -237,6 +267,9 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 
 /area/ship/crew/toilet/three
 	name = "Restroom 3"
+
+/area/ship/crew/toilet/showers
+	name = "Showers"
 
 /area/ship/crew/canteen
 	name = "Canteen"
@@ -274,6 +307,10 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	icon_state = "law"
 	sound_environment = SOUND_AREA_SMALL_SOFTFLOOR
 
+/area/ship/crew/law_office/affairs
+	name = "Internal Affairs Office"
+	icon_state = "law"
+
 /area/ship/crew/solgov
 	name = "SolGov Consulate"
 	icon_state = "solgov"
@@ -304,6 +341,9 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	icon_state = "janitor"
 	sound_environment = SOUND_AREA_SMALL_ENCLOSED
 
+/area/ship/crew/smoking
+	name = "Smoking Room"
+
 /// Medical Bay ///
 /area/ship/medical
 	name = "Infirmary"
@@ -325,6 +365,24 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 
 /area/ship/medical/psych
 	name = "Psych's Office"
+
+/area/ship/medical/recovery
+	name = "Recovery Room"
+
+/area/ship/medical/recovery/recoveryone
+	name = "Recovery Room 1"
+
+/area/ship/medical/recovery/recoverytwo
+	name = "Recovery Room 2"
+
+/area/ship/medical/storage
+	name = "Medical Storage"
+
+/area/ship/medical/cmo
+	name = "Chief Medical Officer's Office"
+
+/area/ship/medical/cmo/director
+	name = "Medical Director's Office"
 
 /// Science Lab ///
 /area/ship/science
@@ -442,6 +500,14 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 
 /area/ship/security/dock
 	name = "Shuttle Dock"
+	icon_state = "security"
+
+/area/ship/security/hos
+	name = "Head of Security's Office"
+	icon_state = "security"
+
+/area/ship/security/hos/director
+	name = "Security Director's Office"
 	icon_state = "security"
 
 /// Cargo Bay ///
@@ -569,16 +635,20 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 /area/ship/storage/equip
 	name = "Equipment Room"
 
+/area/ship/roumain
+	name = "Hunter's Glade"
+	icon_state = "Sleep"
+
 /// External Areas ///
 /area/ship/external
 	name = "External"
 	icon_state = "space_near"
-	dynamic_lighting = DYNAMIC_LIGHTING_IFSTARLIGHT
+	static_lighting_if_starlight = TRUE
 	ambience_index = AMBIENCE_SPACE
 	sound_environment = SOUND_AREA_SPACE
 	lightswitch = TRUE
 
 /area/ship/external/dark
 	name = "Dark External"
-	dynamic_lighting = DYNAMIC_LIGHTING_FORCED
+	static_lighting_if_starlight = FALSE
 	icon_state = "space_near"

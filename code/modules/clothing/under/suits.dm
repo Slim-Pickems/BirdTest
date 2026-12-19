@@ -17,8 +17,8 @@
 	supports_variations = DIGITIGRADE_VARIATION_NO_NEW_ICON | VOX_VARIATION
 
 /obj/item/clothing/under/suit/sl
-	desc = "It's a very amish looking suit."
-	name = "amish suit"
+	desc = "A rather formal looking suit."
+	name = "formal suit"
 	icon_state = "sl_suit"
 
 /obj/item/clothing/under/suit/waiter
@@ -90,6 +90,14 @@
 	icon_state = "charcoal_suit"
 	item_state = "charcoal_suit"
 	roll_sleeves = TRUE
+	roll_down = TRUE
+	supports_variations = DIGITIGRADE_VARIATION
+
+/obj/item/clothing/under/suit/unbuttoned
+	name = "unbuttoned suit"
+	desc = "A grey, unbuttoned suit. Very unprofessional."
+	icon_state = "unbuttoned_suit"
+	item_state = "unbuttoned_suit"
 	roll_down = TRUE
 	supports_variations = DIGITIGRADE_VARIATION
 

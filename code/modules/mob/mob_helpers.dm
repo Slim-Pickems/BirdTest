@@ -67,19 +67,6 @@
 			return /obj/item
 	return null
 
-/**
- * Return the zone or randomly, another valid zone
- *
- * probability controls the chance it chooses the passed in zone, or another random zone
- * defaults to 80
- */
-/proc/ran_zone(zone, probability = 80)
-	if(prob(probability))
-		zone = check_zone(zone)
-	else
-		zone = pick_weight(list(BODY_ZONE_HEAD = 4, BODY_ZONE_CHEST = 64, BODY_ZONE_L_ARM = 8, BODY_ZONE_R_ARM = 8, BODY_ZONE_L_LEG = 8, BODY_ZONE_R_LEG = 8))
-	return zone
-
 ///Would this zone be above the neck
 /proc/above_neck(zone)
 	var/list/zones = list(BODY_ZONE_HEAD, BODY_ZONE_PRECISE_MOUTH, BODY_ZONE_PRECISE_EYES)
@@ -110,6 +97,29 @@
 		else
 			. += "*"
 	return sanitize(.)
+
+/**
+ * Convert random characters that are part of words in a passed message to stars
+ *
+ * * phrase - the string to process
+ * * probability - probability a character in a word gets changed
+ *
+ * Should be faster than stars() for very long strings but that shouldn't be a big deal
+*/
+/proc/sign_language_stars(phrase) // letters and numbers in sign language are done with one hand! let's emulate that
+	phrase = html_decode(phrase)
+
+	var/regex/star_regex = GLOB.sign_language_words
+
+	phrase = star_regex.Replace_char(phrase, /proc/star_char)
+
+	return sanitize(phrase)
+
+/proc/star_char(char)
+	if(prob(50))
+		return "*"
+	else
+		return char
 
 /**
  * Makes you speak like you're drunk
@@ -192,6 +202,25 @@
 	return sanitize(.)
 
 #define CLOCK_CULT_SLUR(phrase) sanitize(text2ratvar(phrase))
+
+//muffles speech
+/proc/muffle(phrase)
+	phrase = html_decode(phrase)
+	var/leng = length(phrase)
+	. = ""
+	var/newletter = ""
+	var/rawchar = ""
+	var/static/regex/mmph_exempt = regex(@@[aeiouyAEIOUYmnhfMNHF "'()[\]{}.!?,:;_`~-]@)
+	for(var/i = 1, i <= leng, i += length(rawchar))
+		rawchar = newletter = phrase[i]
+		if(!mmph_exempt.Find(rawchar))
+			if(is_uppercase_character(rawchar))
+				newletter = pick("M","N","H","F")
+			else
+				newletter = pick("m","n","h","f")
+		. += newletter
+
+	return sanitize(.)
 
 ///Adds stuttering to the message passed in
 /proc/stutter(phrase)
@@ -336,9 +365,9 @@
 		a_intent = possible_a_intents[current_intent]
 
 
-	if (a_intent == INTENT_HARM)
-		var/obj/O = pulling
-		if (istype(O) && (O.density || O.drag_slowdown))
+	if (a_intent == INTENT_HARM || a_intent == INTENT_GRAB)
+		var/obj/pulled_obj = pulling
+		if (!iscarbon(src) && istype(pulled_obj) && (pulled_obj.density || pulled_obj.drag_slowdown)) // carbons face what they drag while moving instead
 			face_mouse = FALSE
 		else
 			face_mouse = TRUE

@@ -50,6 +50,17 @@
 	alt_uniform = /obj/item/clothing/under/cybersun/sneak
 	head = /obj/item/clothing/head/soft/cybersun
 
+/datum/outfit/job/cybersun/troubleshooter
+	name = "Cybersun - Troubleshooter"
+	id_assignment = "Troubleshooter"
+
+	jobtype = /datum/job/officer
+	job_icon = "securityofficer"
+
+	uniform = /obj/item/clothing/under/cybersun/suit
+	alt_uniform = /obj/item/clothing/under/cybersun/sneak
+	head = /obj/item/clothing/head/soft/cybersun
+
 /datum/outfit/job/cybersun/paramedic
 	name = "Cybersun - Trauma Team"
 	id_assignment = "Trauma Team Technician"
@@ -120,6 +131,11 @@
 	head = /obj/item/clothing/head/cybersun
 	id = /obj/item/card/id/syndicate_command/crew_id
 	glasses = /obj/item/clothing/glasses/sunglasses
+
+/* same shit different name */
+/datum/outfit/job/cybersun/officer/intelligence_officer/agent
+	name = "Cybersun - Executive Agent"
+	id_assignment = "Executive Agent"
 
 /datum/outfit/job/cybersun/officer/cmo
 	name = "Cybersun - Medical Director"

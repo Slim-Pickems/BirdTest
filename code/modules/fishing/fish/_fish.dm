@@ -33,7 +33,7 @@
 	/// What type of reagent this fish needs to be fed.
 	var/food = /datum/reagent/consumable/nutriment
 	/// How often the fish needs to be fed
-	var/feeding_frequency = 30 MINUTES
+	var/feeding_frequency = 60 MINUTES
 	/// Time of last feedeing
 	var/last_feeding
 
@@ -129,7 +129,7 @@
 		if(do_after(user, 30, target = src))
 			to_chat(user, span_notice("You fillet the [src]."))
 			new fillet_type(loc, 1)
-		qdel(src)
+			qdel(src)
 
 /obj/item/fish/examine(mob/user)
 	. = ..()

@@ -82,12 +82,14 @@
 	AddComponent(/datum/component/appearance_on_aggro, overlay_icon = icon, overlay_state = "[initial(icon_state)]_attack")
 	AddComponent(/datum/component/light_on_aggro, 6, 0.4, LIGHT_COLOR_INTENSE_RED)
 	AddComponent(/datum/component/aggro_speech, phrase_list = aggro_quips, phrase_chance = 30)
+	ADD_TRAIT(src, TRAIT_RADIMMUNE, INNATE_TRAIT)
 	if(!ranged_attacker)
 		return
 	AddComponent(/datum/component/ranged_attacks, calibre, null, firing_sound, spread = firing_spread)
 
 /mob/living/basic/hivebot/death(gibbed)
 	do_sparks(n = 3, c = TRUE, source = src)
+	REMOVE_TRAIT(src, TRAIT_RADIMMUNE, INNATE_TRAIT)
 	return ..()
 
 /mob/living/basic/hivebot/ranged
@@ -147,6 +149,7 @@
 /mob/living/basic/hivebot/core //slave to the system
 	name = "core hivebot"
 	desc = "A massive, alien tower of metal and circuitry. Eyes adorn its body, each one casting a ray of electronic light in myriad directions. Slaved to its whim is a scrapped turret mounting, angrily glancing at the world around it."
+	icon = 'icons/mob/hivebot_core.dmi'
 	icon_state = "core"
 	icon_living = "core"
 	icon_dead = "core"
@@ -174,10 +177,6 @@
 	"TARGET LOCKED!!",
 	"CANNON ARMED!!",
 	)
-
-/mob/living/basic/hivebot/core/Initialize(mapload)
-	. = ..()
-	update_transform(1.3)
 
 /mob/living/basic/hivebot/core/death(gibbed)
 	//once we get better sprites i want this to be like the claw's death. aka fucking cool.

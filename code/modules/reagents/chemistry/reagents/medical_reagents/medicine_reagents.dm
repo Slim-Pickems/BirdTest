@@ -261,7 +261,7 @@
 		var/mob/living/carbon/burn_ward_attendee = M
 		for(var/owie in burn_ward_attendee.all_wounds)
 			var/datum/wound/burn = owie
-			burn.on_tane(reac_volume/4)
+			burn.on_tane(reac_volume/2)
 	if(show_message && !HAS_TRAIT(M, TRAIT_ANALGESIA))
 		to_chat(M, span_danger("You feel your burns regenerating! Your nerves are burning!"))
 		SEND_SIGNAL(M, COMSIG_ADD_MOOD_EVENT, "painful_medicine", /datum/mood_event/painful_medicine)
@@ -326,7 +326,7 @@
 		var/mob/living/carbon/burn_ward_attendee = M
 		for(var/owie in burn_ward_attendee.all_wounds)
 			var/datum/wound/burn = owie
-			burn.on_tane(reac_volume/2)
+			burn.on_tane(reac_volume)
 
 	..()
 
@@ -365,7 +365,7 @@
 			var/mob/living/carbon/burn_ward_attendee = M
 			for(var/owie in burn_ward_attendee.all_wounds)
 				var/datum/wound/burn = owie
-				burn.on_tane(reac_volume)
+				burn.on_tane(reac_volume*2)
 
 	..()
 
@@ -482,13 +482,13 @@
 
 /datum/reagent/medicine/dexalin
 	name = "Dexalin"
-	description = "Restores oxygen loss. Overdose causes it instead."
+	description = "A medication that rapidly restores blood oxygenation. Overdose reverses this effect."
 	reagent_state = LIQUID
 	color = "#0080FF"
 	overdose_threshold = 30
 
 /datum/reagent/medicine/dexalin/on_mob_life(mob/living/carbon/M, seconds_per_tick, times_fired)
-	M.adjustOxyLoss(-0.25 * REM * seconds_per_tick, 0)
+	M.adjustOxyLoss(-1 * REM * seconds_per_tick, 0)
 	..()
 	. = 1
 
@@ -614,7 +614,7 @@
 	. = ..()
 
 /datum/reagent/medicine/anti_rad/on_mob_life(mob/living/carbon/M, seconds_per_tick, times_fired)
-	M.radiation -= M.radiation - rand(25 * seconds_per_tick, 75 * seconds_per_tick)
+	M.radiation = max(M.radiation - rand(25 * seconds_per_tick, 75 * seconds_per_tick), 0)
 	M.adjust_disgust(2 * REM * seconds_per_tick)
 	..()
 	. = 1
@@ -652,22 +652,28 @@
 
 /datum/reagent/medicine/synthflesh
 	name = "Synthflesh"
-	description = "Has a 100% chance of instantly healing brute and burn damage. One unit of the chemical will heal one point of damage. Touch application only."
+	description = "A synthetic flesh agent, applied topically it causes flesh to rapidly regrow."
 	reagent_state = LIQUID
 	color = "#FFEBEB"
+	metabolization_rate = 2 * REAGENTS_METABOLISM
 
-/datum/reagent/medicine/synthflesh/expose_mob(mob/living/M, method=TOUCH, reac_volume,show_message = 1)
+/datum/reagent/medicine/synthflesh/expose_mob(mob/living/M, method=TOUCH, reac_volume,show_message = 1) //Touch application converts brute and burn to oxy at a 1u for 1 damage rate for splashed beakers, 1u for 2 damage for patches and hypos/medsprays
 	if(iscarbon(M))
 		var/mob/living/carbon/carbies = M
 		if (carbies.stat == DEAD)
 			show_message = 0
 		if(method in list(PATCH, TOUCH, VAPOR))
-			var/harmies = min(carbies.getBruteLoss(),carbies.adjustBruteLoss(-1.25 * reac_volume)*-1)
-			var/burnies = min(carbies.getFireLoss(),carbies.adjustFireLoss(-1.25 * reac_volume)*-1)
+			if(method in list(PATCH))
+				var/harmies = min(carbies.getBruteLoss(),carbies.adjustBruteLoss(-2 * reac_volume)*-1)
+				var/burnies = min(carbies.getFireLoss(),carbies.adjustFireLoss(-2 * reac_volume)*-1)
+				carbies.adjustOxyLoss((harmies+burnies)*1)
+			else
+				var/harmies = min(carbies.getBruteLoss(),carbies.adjustBruteLoss(-1 * reac_volume)*-1)
+				var/burnies = min(carbies.getFireLoss(),carbies.adjustFireLoss(-1 * reac_volume)*-1)
+				carbies.adjustOxyLoss((harmies+burnies)*1)
 			for(var/i in carbies.all_wounds)
 				var/datum/wound/iter_wound = i
 				iter_wound.on_synthflesh(reac_volume)
-			carbies.adjustToxLoss((harmies+burnies)*0.66)
 			if(show_message)
 				to_chat(carbies, span_danger("You feel your burns and bruises healing! It stings like hell!"))
 			SEND_SIGNAL(carbies, COMSIG_ADD_MOOD_EVENT, "painful_medicine", /datum/mood_event/painful_medicine)
@@ -900,4 +906,3 @@
 	M.set_timed_status_effect(2 SECONDS * REM, /datum/status_effect/jitter, only_if_higher = TRUE)
 	M.adjust_timed_status_effect(2 SECONDS * REM, /datum/status_effect/dizziness, max_duration = 20 SECONDS)
 	..()
-

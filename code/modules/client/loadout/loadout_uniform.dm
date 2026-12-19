@@ -22,6 +22,10 @@
 	display_name = "cargo pants, recolorable"
 	path = /obj/item/clothing/under/pants/cargo
 
+/datum/gear/uniform/cargoshorts
+	display_name = "cargo shorts, recolorable"
+	path = /obj/item/clothing/under/shorts/cargo
+
 //Colored jumpsuits
 
 /datum/gear/uniform/color
@@ -50,17 +54,13 @@
 	display_name = "dolphin shorts"
 	path = /obj/item/clothing/under/shorts/dolphin
 
+/datum/gear/uniform/compressionshorts
+	display_name = "compression shorts, colorable"
+	path = /obj/item/clothing/under/shorts/compression
+
 /datum/gear/uniform/jorts
-	display_name = "jorts"
+	display_name = "jean shorts, colorable"
 	path = /obj/item/clothing/under/shorts/jorts
-
-/datum/gear/uniform/explorershorts
-	display_name = "explorer shorts"
-	path = /obj/item/clothing/under/shorts/explorer
-
-/datum/gear/uniform/brownjorts
-	display_name = "brown jorts"
-	path = /obj/item/clothing/under/shorts/brownjorts
 
 //Pants
 /datum/gear/uniform/pants
@@ -123,8 +123,8 @@
 /datum/gear/uniform/suit
 	subtype_path = /datum/gear/uniform/suit
 
-/datum/gear/uniform/suit/amish
-	display_name = "suit, amish"
+/datum/gear/uniform/suit/formal
+	display_name = "suit, formal"
 	path = /obj/item/clothing/under/suit/sl
 
 /datum/gear/uniform/suit/white
@@ -166,6 +166,10 @@
 /datum/gear/uniform/suit/charcoalskirt
 	display_name = "skirt, charcoal"
 	path = /obj/item/clothing/under/suit/charcoal/skirt
+
+/datum/gear/uniform/suit/unbuttoned
+	display_name = "suit, unbuttoned"
+	path = /obj/item/clothing/under/suit/unbuttoned
 
 /datum/gear/uniform/suit/white_skirt
 	display_name = "suitskirt, white shirt"
@@ -323,6 +327,10 @@
 	display_name = "overalls, brown"
 	path = /obj/item/clothing/under/overalls/brown
 
+/datum/gear/uniform/overall_dress
+	display_name = "overall dress (colorable)"
+	path = /obj/item/clothing/under/dress/overall_dress
+
 // skirts
 /datum/gear/uniform/shortskirt
 	display_name = "short skirt (colorable)"
@@ -331,3 +339,11 @@
 /datum/gear/uniform/miniskirt
 	display_name = "mini skirt (colorable)"
 	path = /obj/item/clothing/under/shorts/miniskirt
+
+/datum/gear/uniform/pencilskirt
+	display_name = "pencil skirt (colorable)"
+	path = /obj/item/clothing/under/shorts/pencilskirt
+
+/datum/gear/uniform/leatherskirt
+	display_name = "leather skirt (colorable)"
+	path = /obj/item/clothing/under/shorts/leatherskirt

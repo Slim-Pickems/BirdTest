@@ -158,16 +158,6 @@
 
 	wear_modifier = 4
 
-/obj/item/ammo_casing/shotgun/laserscatter
-	name = "scatter plasma shell"
-	desc = "An advanced shotgun shell that uses a micro laser to replicate the effects of an EP weapon in a ballistic package."
-	icon_state = "laser"
-	projectile_type = /obj/projectile/beam/weak/shotgun/sharplite
-	pellets = 6
-	variance = 25
-
-	wear_modifier = 2
-
 /obj/item/ammo_casing/shotgun/pulseslug
 	name = "pulse slug"
 	desc = "A delicate device which can be loaded into a shotgun. The primer acts as a button which triggers the gain medium and fires a powerful \
@@ -179,6 +169,7 @@
 	wear_modifier = 2
 
 /obj/item/ammo_casing/shotgun/buckshot/twobore
+	autowiki_hidden = TRUE //twobore only, admeme i think?
 	name = "two-bore shell"
 	desc = "A massive fucking two-bore shell."
 	caliber = "twobore"
@@ -186,5 +177,106 @@
 	pellets = 6
 	variance = 20
 	transform = matrix(2, 0, 0, 0, 2, 0)
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/shotgun/buckshot/fourbore
+	autowiki_hidden = TRUE
+	name = "four-bore shell"
+	desc = "A massive four-bore shell."
+	icon_state = "fourbore"
+	caliber = "fourbore"
+	projectile_type = /obj/projectile/bullet/pellet/fourbore
+	pellets = 8
+	variance = 20
+	transform = matrix(1, 0, 0, 0, 1, 0)
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/shotgun/fourbore
+	autowiki_hidden = TRUE
+	name = "four-bore shotgun slug"
+	desc = "A hefty four-bore lead-steel alloyed slug capable of wrecking a ship's engine with one round."
+	icon_state = "fourboreslug"
+	caliber = "fourbore"
+	custom_materials = list(/datum/material/iron=4000)
+	projectile_type = /obj/projectile/bullet/slug/fourbore
+	transform = matrix(1, 0, 0, 0, 1, 0)
+
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/shotgun/buckshot/fourbore/shrapnel
+	autowiki_hidden = TRUE
+	name = "four-bore shrapnel shell"
+	desc = "A four-bore shrapnel shell. Rated for extreme close quarters environments. Use on soft-body targets only."
+	icon_state = "fourboreshrapnel"
+	caliber = "fourbore"
+	projectile_type = /obj/projectile/bullet/pellet/fourbore/shrapnel
+	pellets = 16
+	variance = 30
+	transform = matrix(1, 0, 0, 0, 1, 0)
+
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/shotgun/fourbore/flashbang
+	autowiki_hidden = TRUE
+	name = "four-bore flashbang shell"
+	desc = "A four-bore flashbang shell. Often utilized by SWAT breaching teams to quickly clear a room."
+	icon_state = "fourboreflashbang"
+	caliber = "fourbore"
+	custom_materials = list(/datum/material/iron=4000)
+	projectile_type = /obj/projectile/bullet/slug/fourbore/flashbang
+	transform = matrix(1, 0, 0, 0, 1, 0)
+
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/shotgun/fourbore/teargas
+	autowiki_hidden = TRUE
+	name = "four-bore teargas shell"
+	desc = "A four-bore teargas shell. Commonly seen in riot suppression and control. However, it is not uncommon to see them used by policing forces to dissipate a rowdy croud."
+	icon_state = "fourboreteargas"
+	caliber = "fourbore"
+	custom_materials = list(/datum/material/iron=4000)
+	projectile_type = /obj/projectile/bullet/slug/fourbore/teargas
+	transform = matrix(1, 0, 0, 0, 1, 0)
+
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/needle
+	name = "5.8x42mm needle flechette shell"
+	desc = "A 5.8x42mm needle flechette shell."
+	icon_state = "needleround"
+	projectile_type = /obj/projectile/bullet/slug/needle
+	pellets = 4
+	variance = 7
+	stack_size = 20
+	caliber = "needle"
+	wear_modifier = 1
+
+/obj/item/ammo_casing/thorn
+	name = "5.8x20mm thorn flechette shell"
+	desc = "A 5.8x20mm thorn flechette shell."
+	icon_state = "thornround"
+	pellets = 4
+	projectile_type = /obj/projectile/bullet/slug/thorn
+	variance = 10
+	stack_size = 25
+	caliber = "thorn"
+
+	wear_modifier = 1
+
+/obj/item/ammo_casing/nail
+	name = "7x55mm nail flechette shell"
+	desc = "A 7x55mm nail flechette shell."
+	icon_state = "nailround"
+	pellets = 3
+	projectile_type = /obj/projectile/bullet/slug/nail
+	variance = 5
+	stack_size = 15
+	caliber = "nail"
 
 	wear_modifier = 1

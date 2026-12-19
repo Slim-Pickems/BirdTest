@@ -5,6 +5,7 @@
 	lefthand_file = 'icons/obj/guns/manufacturer/warra_sharplite/lefthand.dmi'
 	righthand_file = 'icons/obj/guns/manufacturer/warra_sharplite/righthand.dmi'
 	mob_overlay_icon = 'icons/obj/guns/manufacturer/warra_sharplite/onmob.dmi'
+	bad_type = /obj/item/gun/energy/sharplite
 
 	ammo_type = list(/obj/item/ammo_casing/energy/disabler/sharplite, /obj/item/ammo_casing/energy/laser/sharplite)
 
@@ -21,9 +22,11 @@
 	muzzleflash_iconstate = "muzzle_flash_sharplite"
 	light_color = COLOR_PALE_BLUE_GRAY
 
+	recoil = 0
+	recoil_unwielded = 1
+
 	modifystate = TRUE
 	ammo_x_offset = 2
-	dual_wield_spread = 60
 	wield_slowdown = LASER_RIFLE_SLOWDOWN
 	manufacturer = MANUFACTURER_SHARPLITE_NEW
 	w_class = WEIGHT_CLASS_NORMAL
@@ -44,6 +47,7 @@
 	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/mini
 	allowed_ammo_types = list(
 		/obj/item/stock_parts/cell/gun/sharplite/mini,
+		/obj/item/stock_parts/cell/gun/sharplite/mini/empty,
 	)
 	ammo_type = list(/obj/item/ammo_casing/energy/disabler/sharplite, /obj/item/ammo_casing/energy/laser/sharplite/efficent)
 
@@ -56,7 +60,7 @@
 	wield_slowdown = LASER_PISTOL_SLOWDOWN
 
 	spread = 4
-	spread_unwielded = 8
+	spread_unwielded = 4
 
 	muzzleflash_iconstate = "muzzle_flash_sharplite"
 
@@ -81,6 +85,8 @@
 	allowed_ammo_types = list(
 		/obj/item/stock_parts/cell/gun/sharplite,
 		/obj/item/stock_parts/cell/gun/sharplite/plus,
+		/obj/item/stock_parts/cell/gun/sharplite/empty,
+		/obj/item/stock_parts/cell/gun/sharplite/plus/empty,
 	)
 	force = 10
 	ammo_type = list(/obj/item/ammo_casing/energy/disabler/sharplite/hos, /obj/item/ammo_casing/energy/laser/sharplite/hos, /obj/item/ammo_casing/energy/ion/hos)
@@ -88,22 +94,27 @@
 	resistance_flags = INDESTRUCTIBLE | LAVA_PROOF | FIRE_PROOF | ACID_PROOF
 	manufacturer = MANUFACTURER_SHARPLITE_NEW
 
+	recoil = 0.5
+	recoil_unwielded = 2
+
 /obj/item/gun/energy/sharplite/yari/empty_cell
 	spawn_no_ammo = TRUE
+
+/obj/item/gun/energy/sharplite/yari/no_cell
+	default_ammo_type = FALSE
 
 /obj/item/gun/energy/sharplite/yari/brazil
 	name = "modified antique laser gun"
 	desc = "It's somehow modified to have more firemodes."
 	icon_state = "capgun_brazil_hos"
 	item_state = "hoslaserkill0"
-	manufacturer = MANUFACTURER_SHARPLITE
+	manufacturer = MANUFACTURER_NONE
 
 /obj/item/gun/energy/sharplite/yari/brazil/true
 	desc = "This genuine antique laser gun, modified with an experimental suite of alternative firing modes based on the X-01 MultiPhase Energy Gun, is now truly one of the finest weapons in the frontier."
 	icon_state = "capgun_hos"
 	item_state = "hoslaserkill0"
 	selfcharge = 1
-	manufacturer = MANUFACTURER_SHARPLITE
 
 /obj/item/gun/energy/sharplite/rush
 	name = "\improper L305 “Rush” Tactical Plasma Gun"
@@ -155,6 +166,9 @@
 /obj/item/gun/energy/sharplite/rush/empty_cell
 	spawn_no_ammo = TRUE
 
+/obj/item/gun/energy/sharplite/rush/no_cell
+	default_ammo_type = FALSE
+
 /obj/item/gun/energy/sharplite/surge
 	name = "SL L201 “Surge” Marksman Plasma Rifle"
 	desc = "A long rifle-sized electroplasma gun. Specialized for long-range shooting, with an extended focusing assembly that produces much higher projectile velocities and more powerful bolts at the cost of power usage."
@@ -181,6 +195,9 @@
 
 	spread = 0
 	spread_unwielded = 12
+
+	recoil = 1
+	recoil_unwielded = 3
 
 	slot_available = list(
 		ATTACHMENT_SLOT_RAIL = 1,
@@ -211,6 +228,9 @@
 
 	spread = 2
 	spread_unwielded = 10
+
+	recoil = 0.5
+	recoil_unwielded = 2
 
 	slot_available = list(
 		ATTACHMENT_SLOT_RAIL = 1,
@@ -246,11 +266,15 @@
 	wield_slowdown = SMG_SLOWDOWN
 	aimed_wield_slowdown = LONG_RIFLE_AIM_SLOWDOWN
 	wield_delay = 0.4 SECONDS
+	fire_delay = 0.15 SECONDS
 
 	slot_flags = ITEM_SLOT_BACK | ITEM_SLOT_SUITSTORE
 
 	spread = 2
 	spread_unwielded = 10
+
+	recoil = 0.5
+	recoil_unwielded = 1
 
 	slot_available = list(
 		ATTACHMENT_SLOT_RAIL = 1,
@@ -274,6 +298,7 @@
 	lefthand_file = 'icons/obj/guns/manufacturer/inteq/lefthand.dmi'
 	righthand_file = 'icons/obj/guns/manufacturer/inteq/righthand.dmi'
 	mob_overlay_icon = 'icons/obj/guns/manufacturer/inteq/onmob.dmi'
+	manufacturer = MANUFACTURER_INTEQ
 
 	icon_state = "x12_inteq"
 	item_state = "x12_inteq"
@@ -308,6 +333,9 @@
 	aimed_wield_slowdown = SHOTGUN_AIM_SLOWDOWN
 	wield_delay = 0.8 SECONDS
 
+	recoil = 0.5
+	recoil_unwielded = 2
+
 	slot_flags = ITEM_SLOT_BACK | ITEM_SLOT_SUITSTORE
 
 	zoom_amt = SHOTGUN_ZOOM
@@ -326,14 +354,17 @@
 /obj/item/gun/energy/sharplite/amperage/empty_cell
 	spawn_no_ammo = TRUE
 
+/obj/item/gun/energy/sharplite/amperage/no_cell
+	default_ammo_type = FALSE
+
 /obj/item/gun/energy/sharplite/amperage/zeta
+	autowiki_hidden = TRUE //not obtainable afaik
 	name = "\improper SL X-45"
 	desc = "A very old looking X-46, it has no stock or much decoration, and it is from before... Hey! What's this screen next to the mode select button?"
 
 	icon_state = "x46_zeta"
 	item_state = "x46_zeta"
 	shaded_charge = TRUE
-	manufacturer = MANUFACTURER_SHARPLITE
 
 	w_class = WEIGHT_CLASS_BULKY
 	var/obj/item/modular_computer/integratedNTOS
@@ -369,13 +400,13 @@
 	item_state = "al655"
 
 	ammo_type = list(/obj/item/ammo_casing/energy/laser/assault/sharplite)
-	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/plus
+	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/heavy
 
 	allowed_ammo_types = list(
-		/obj/item/stock_parts/cell/gun/sharplite,
-		/obj/item/stock_parts/cell/gun/sharplite/plus,
-		/obj/item/stock_parts/cell/gun/sharplite/empty,
-		/obj/item/stock_parts/cell/gun/sharplite/plus/empty,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/plus,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/empty,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/plus/empty,
 	)
 
 	weapon_weight = WEAPON_MEDIUM
@@ -386,6 +417,9 @@
 
 	shaded_charge = TRUE
 	modifystate = FALSE
+
+	recoil = 0.5
+	recoil_unwielded = 3
 
 	fire_delay = 0.2 SECONDS
 
@@ -413,6 +447,7 @@
 	lefthand_file = 'icons/obj/guns/manufacturer/inteq/lefthand.dmi'
 	righthand_file = 'icons/obj/guns/manufacturer/inteq/righthand.dmi'
 	mob_overlay_icon = 'icons/obj/guns/manufacturer/inteq/onmob.dmi'
+	manufacturer = MANUFACTURER_INTEQ
 
 	icon_state = "al655_inteq"
 	item_state = "al655_inteq"
@@ -425,13 +460,13 @@
 	item_state = "al607"
 
 	ammo_type = list(/obj/item/ammo_casing/energy/lasergun/sharplite/sniper)
-	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/plus
+	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/heavy
 
 	allowed_ammo_types = list(
-		/obj/item/stock_parts/cell/gun/sharplite,
-		/obj/item/stock_parts/cell/gun/sharplite/plus,
-		/obj/item/stock_parts/cell/gun/sharplite/empty,
-		/obj/item/stock_parts/cell/gun/sharplite/plus/empty,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/plus,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/empty,
+		/obj/item/stock_parts/cell/gun/sharplite/heavy/plus/empty,
 	)
 
 	weapon_weight = WEAPON_MEDIUM
@@ -445,6 +480,9 @@
 
 	spread = -4
 	spread_unwielded = 40
+
+	recoil = 1.5
+	recoil_unwielded = 6
 
 	wield_slowdown = SNIPER_SLOWDOWN
 	wield_delay = 1.3 SECONDS
@@ -475,6 +513,7 @@
 	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite/mini
 	allowed_ammo_types = list(
 		/obj/item/stock_parts/cell/gun/sharplite/mini,
+		/obj/item/stock_parts/cell/gun/sharplite/mini/empty,
 	)
 	ammo_type = list(/obj/item/ammo_casing/energy/disabler/sharplite/hos, /obj/item/ammo_casing/energy/laser/sharplite/hos, /obj/item/ammo_casing/energy/trap)
 	ammo_x_offset = 1
@@ -502,7 +541,7 @@
 	icon_state = "laser"
 	item_state = "laser"
 
-	manufacturer = MANUFACTURER_SHARPLITE
+	manufacturer = MANUFACTURER_NONE
 	default_ammo_type = /obj/item/stock_parts/cell/gun/sharplite
 
 	allowed_ammo_types = list(
@@ -525,7 +564,8 @@
 	ammo_x_offset = 3
 	selfcharge = TRUE
 	resistance_flags = INDESTRUCTIBLE | LAVA_PROOF | FIRE_PROOF | ACID_PROOF
-	manufacturer = MANUFACTURER_SHARPLITE
+
+	autowiki_hidden = TRUE
 
 /obj/item/gun/energy/laser/captain/brazil
 	icon_state = "capgun_brazil"

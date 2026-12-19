@@ -48,6 +48,7 @@
 		set_cap_status(cap_on)
 	else
 		cap_on = FALSE
+	update_appearance()
 
 /obj/item/reagent_containers/proc/add_initial_reagents()
 	if(list_reagents)
@@ -146,6 +147,7 @@
 
 /obj/item/reagent_containers/attack_hand_secondary(mob/user)
 	attack_self_secondary(user)
+	return SECONDARY_ATTACK_CANCEL_ATTACK_CHAIN
 
 /obj/item/reagent_containers/attack_self_secondary(mob/user)
 	if(!can_interact(user))

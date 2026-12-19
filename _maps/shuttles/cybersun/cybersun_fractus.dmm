@@ -1,4 +1,13 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ab" = (
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning,
+/obj/machinery/porta_turret/ship/cybersun{
+	id = "fractus_grid";
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled,
+/turf/open/floor/engine/hull,
+/area/ship/external/dark)
 "ac" = (
 /obj/structure/sign/poster/contraband/cybersun{
 	pixel_x = 27
@@ -8,6 +17,10 @@
 "aj" = (
 /obj/effect/turf_decal/corner/opaque/syndiered/bordercee,
 /obj/structure/chair/handrail,
+/obj/machinery/newscaster/directional{
+	dir = 1;
+	pixel_y = 31
+	},
 /turf/open/floor/plasteel/mono/white,
 /area/ship/security/armory)
 "am" = (
@@ -20,7 +33,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
 "aq" = (
 /obj/structure/table/chem,
@@ -49,7 +62,7 @@
 	pixel_x = -5;
 	pixel_y = -2
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/hallway/central)
 "as" = (
 /obj/machinery/telecomms/relay/preset/cybersun,
@@ -123,7 +136,7 @@
 /obj/item/radio/intercom/directional/north{
 	pixel_x = -8
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "aJ" = (
 /obj/structure/closet/cabinet{
@@ -196,7 +209,7 @@
 	pixel_x = -12;
 	pixel_y = -3
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormthree)
 "aL" = (
 /obj/machinery/door/airlock/hatch{
@@ -259,17 +272,14 @@
 /turf/open/floor/plasteel/mono,
 /area/ship/cargo)
 "aS" = (
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 10
+/obj/structure/cable/cyan{
+	icon_state = "1-2"
 	},
-/obj/machinery/power/apc/auto_name/directional/south,
-/obj/structure/cable/cyan,
-/obj/machinery/light_switch{
-	dir = 1;
-	pixel_x = -12;
-	pixel_y = -16
+/obj/effect/turf_decal/siding/wood/corner/maple,
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner{
+	dir = 1
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "aZ" = (
 /obj/structure/cable/cyan{
@@ -313,30 +323,6 @@
 "bp" = (
 /turf/closed/wall/mineral/titanium,
 /area/ship/crew/toilet)
-"bs" = (
-/obj/structure/closet/secure_closet/armorycage,
-/obj/item/ammo_box/magazine/m45_cobra/empty{
-	pixel_x = 9;
-	pixel_y = -9
-	},
-/obj/item/ammo_box/magazine/m45_cobra/empty{
-	pixel_x = 8;
-	pixel_y = -6
-	},
-/obj/item/ammo_box/magazine/m57_39_sidewinder/empty{
-	pixel_x = -5;
-	pixel_y = 6
-	},
-/obj/item/ammo_box/magazine/m57_39_sidewinder/empty{
-	pixel_x = -4;
-	pixel_y = 7
-	},
-/obj/effect/turf_decal/corner/opaque/syndiered{
-	dir = 5
-	},
-/obj/machinery/airalarm/directional/north,
-/turf/open/floor/plasteel/dark,
-/area/ship/security/armory)
 "bx" = (
 /obj/structure/closet/crate{
 	name = "Dr. Flare's Magnificent Lighting Solution"
@@ -360,8 +346,19 @@
 /obj/machinery/modular_computer/console/preset/command{
 	dir = 1
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/captain)
+"ca" = (
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning{
+	dir = 1
+	},
+/obj/machinery/porta_turret/ship/cybersun{
+	id = "fractus_grid";
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled,
+/turf/open/floor/engine/hull,
+/area/ship/external/dark)
 "cb" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
 	dir = 4
@@ -377,6 +374,10 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4{
 	dir = 8
+	},
+/obj/machinery/newscaster/directional{
+	dir = 1;
+	pixel_y = 31
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/ccommons)
@@ -397,6 +398,18 @@
 "cI" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ship/engineering)
+"cV" = (
+/obj/effect/turf_decal/corner/opaque/syndiered/border{
+	dir = 8
+	},
+/obj/machinery/firealarm/directional/west{
+	pixel_y = 10
+	},
+/obj/structure/extinguisher_cabinet/directional/west{
+	pixel_y = -3
+	},
+/turf/open/floor/plasteel/mono/white,
+/area/ship/security/armory)
 "cY" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
 	dir = 1
@@ -458,7 +471,7 @@
 /turf/open/floor/plating,
 /area/ship/storage/eva)
 "dx" = (
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "dR" = (
 /obj/effect/turf_decal/siding/wood/mahogany{
@@ -476,13 +489,25 @@
 	pixel_x = -8;
 	pixel_y = 4
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/captain)
 "ec" = (
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 6
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner";
+	dir = 1
+	},
+/turf/open/floor/fancy/hatch/bamboo,
+/area/ship/crew/ccommons)
+"eg" = (
+/obj/effect/turf_decal/siding/wood/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 1
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "en" = (
 /obj/effect/turf_decal/corner/opaque/syndiered/bordercorner,
@@ -509,14 +534,14 @@
 /obj/effect/turf_decal/siding/wood/mahogany{
 	dir = 9
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
 "eR" = (
 /obj/effect/turf_decal/trimline/transparent/syndiered/line{
 	dir = 9
 	},
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer4,
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "fb" = (
 /obj/effect/turf_decal/corner/opaque/syndiered/border{
@@ -573,7 +598,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 6
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "fv" = (
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2,
@@ -583,6 +608,27 @@
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /turf/open/floor/plating,
 /area/ship/storage/eva)
+"fG" = (
+/obj/structure/table/glass,
+/obj/item/reagent_containers/food/drinks/bottle/sake/foxgirl{
+	pixel_x = -11;
+	pixel_y = 5
+	},
+/obj/item/kirbyplants{
+	icon_state = "plant-22";
+	pixel_y = 12;
+	name = "Mr. Shrub"
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass/shotglass{
+	pixel_x = 12;
+	pixel_y = 12
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass/shotglass{
+	pixel_x = 12;
+	pixel_y = 6
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/crew/ccommons)
 "fH" = (
 /obj/structure/toilet{
 	pixel_y = 15
@@ -643,7 +689,7 @@
 	pixel_x = 27
 	},
 /obj/item/radio/intercom/directional/north,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/dormtwo)
 "gy" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -679,6 +725,11 @@
 	dir = 8;
 	pixel_x = 18;
 	pixel_y = -12
+	},
+/obj/machinery/newscaster/directional{
+	dir = 4;
+	pixel_y = 17;
+	pixel_x = 30
 	},
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/ship/cargo)
@@ -716,7 +767,7 @@
 	dir = 10;
 	color = "#792f27"
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
 "gU" = (
 /obj/structure/cable/cyan{
@@ -754,7 +805,12 @@
 	name = "Window Shutters";
 	id = "fralob"
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/machinery/newscaster/directional{
+	dir = 8;
+	pixel_y = -5;
+	pixel_x = -31
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "hp" = (
 /obj/effect/turf_decal/techfloor{
@@ -795,23 +851,19 @@
 	pixel_x = -8;
 	pixel_y = 9
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
-"hW" = (
-/obj/machinery/suit_storage_unit/inherit/locked{
-	req_access_txt = "1"
+"hQ" = (
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning{
+	dir = 1
 	},
-/obj/item/clothing/suit/space/hardsuit/stealth/cybersun,
-/obj/item/clothing/mask/gas/cybersun,
-/obj/effect/turf_decal/corner/opaque/syndiered{
-	dir = 6
+/obj/machinery/porta_turret/ship/cybersun{
+	id = "fractus_grid";
+	dir = 1
 	},
-/obj/structure/sign/poster/contraband/bulldog{
-	pixel_x = 0;
-	pixel_y = 32
-	},
-/turf/open/floor/plasteel/dark,
-/area/ship/security/armory)
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled,
+/turf/open/floor/engine/hull,
+/area/ship/external/dark)
 "ib" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
 	dir = 10
@@ -820,11 +872,47 @@
 /obj/machinery/light/directional/south,
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/ccommons)
+"ie" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4;
+	name = "grav couch";
+	desc = "A comfortable seat designed to support the pilot during high-g manuevers."
+	},
+/obj/structure/safe/floor{
+	number_of_tumblers = 3;
+	tumblers = list(22,9,62)
+	},
+/obj/item/reagent_containers/food/drinks/bottle/sake/foxgirl{
+	pixel_x = 12
+	},
+/obj/item/folder/documents/syndicate/cybersun,
+/obj/item/reagent_containers/food/drinks/flask,
+/obj/item/gun/energy/cybersun/troubleshooter/bridge_safe,
+/obj/item/stock_parts/cell/gun/cybersun/mini{
+	pixel_y = -8;
+	pixel_x = -5
+	},
+/obj/item/stock_parts/cell/gun/cybersun/mini{
+	pixel_y = -8;
+	pixel_x = -5
+	},
+/obj/item/stock_parts/cell/gun/cybersun/mini{
+	pixel_y = -8;
+	pixel_x = -5
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
+"ii" = (
+/obj/effect/turf_decal/corner/opaque/syndiered/border{
+	dir = 6
+	},
+/turf/open/floor/plasteel/mono/white,
+/area/ship/security/armory)
 "ik" = (
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 4
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "io" = (
 /turf/open/floor/carpet/red,
@@ -841,22 +929,16 @@
 	dir = 1
 	},
 /obj/structure/chair/office/light,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
-"iL" = (
-/obj/effect/turf_decal/corner/opaque/syndiered/border{
-	dir = 8
+"iK" = (
+/obj/structure/chair/stool,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner";
+	dir = 1
 	},
-/obj/machinery/firealarm/directional/west{
-	pixel_x = -32;
-	pixel_y = 10
-	},
-/obj/structure/extinguisher_cabinet/directional/west{
-	pixel_x = -23;
-	pixel_y = -3
-	},
-/turf/open/floor/plasteel/mono/white,
-/area/ship/security/armory)
+/turf/open/floor/fancy/hatch/bamboo,
+/area/ship/crew/ccommons)
 "iQ" = (
 /obj/machinery/power/terminal{
 	dir = 8
@@ -873,28 +955,19 @@
 "iS" = (
 /obj/effect/turf_decal/siding/wood/bamboo,
 /obj/structure/chair/stool{
-	dir = 1
+	dir = 1;
+	pixel_y = 5
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "je" = (
-/obj/structure/table/glass,
-/obj/item/food/tiris_fondue{
-	pixel_y = 8
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 1
 	},
-/obj/item/food/ration/condiment/tiris_sele{
-	pixel_y = -3;
-	pixel_x = -6
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner"
 	},
-/obj/item/food/ration/condiment/tiris_sele{
-	pixel_y = 1;
-	pixel_x = -11
-	},
-/obj/item/food/ration/condiment/tiris_sele{
-	pixel_y = -3;
-	pixel_x = -12
-	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "jo" = (
 /obj/machinery/door/airlock{
@@ -964,7 +1037,7 @@
 	pixel_y = 3;
 	pixel_x = -4
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "kC" = (
 /obj/structure/cable/yellow{
@@ -1008,7 +1081,22 @@
 /obj/item/radio/intercom/directional/west{
 	pixel_y = -5
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
+"kS" = (
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 6
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 6
+	},
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 8
+	},
+/obj/machinery/computer/transponder{
+	dir = 1
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "lc" = (
 /obj/effect/turf_decal/isf_small/right{
@@ -1034,8 +1122,10 @@
 /turf/open/floor/engine/hull,
 /area/ship/engineering)
 "lB" = (
-/obj/item/radio/intercom/directional/south,
-/turf/open/floor/suns/hatch/mahogany,
+/obj/machinery/computer/security/telescreen/entertainment/wall/directional/south{
+	pixel_y = -30
+	},
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
 "lH" = (
 /obj/docking_port/stationary{
@@ -1075,7 +1165,11 @@
 	dir = 10
 	},
 /obj/machinery/light/directional/west,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/structure/chair/stool{
+	dir = 1;
+	pixel_y = 5
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "mA" = (
 /obj/structure/platform/ship_two,
@@ -1085,7 +1179,7 @@
 	icon_state = "1-2"
 	},
 /obj/structure/fluff/hedge,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/cargo)
 "mF" = (
 /obj/machinery/door/airlock/hatch{
@@ -1105,7 +1199,8 @@
 /obj/effect/turf_decal/siding/wood/mahogany{
 	dir = 8
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/obj/item/radio/intercom/directional/south,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
 "mV" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
@@ -1120,10 +1215,6 @@
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer2{
 	dir = 4
 	},
-/obj/machinery/light_switch{
-	pixel_y = 21;
-	pixel_x = 11
-	},
 /obj/machinery/atmospherics/pipe/manifold/scrubbers/hidden/layer4,
 /obj/structure/cable/cyan{
 	icon_state = "1-4"
@@ -1132,7 +1223,14 @@
 /area/ship/hallway/central)
 "mW" = (
 /obj/effect/turf_decal/siding/wood/bamboo,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 1
+	},
+/obj/item/kirbyplants{
+	icon_state = "plant-10";
+	pixel_y = 7
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "mY" = (
 /obj/structure/cable/cyan{
@@ -1247,8 +1345,26 @@
 	pixel_x = -11
 	},
 /obj/machinery/light/directional/south,
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
+"om" = (
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 5
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 5
+	},
+/obj/effect/turf_decal/siding/wood/corner/maple{
+	dir = 8
+	},
+/obj/structure/table/glass,
+/obj/item/radio/intercom/wideband/table{
+	dir = 4;
+	pixel_x = 6;
+	pixel_y = 2
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
 "ox" = (
 /obj/effect/turf_decal/industrial/warning/fulltile{
 	color = "#FFFFFF"
@@ -1283,6 +1399,14 @@
 /obj/machinery/atmospherics/pipe/layer_manifold{
 	dir = 4
 	},
+/obj/structure/closet/crate/engineering{
+	name = "uranium crate"
+	},
+/obj/item/stack/sheet/mineral/uranium/twenty,
+/obj/machinery/newscaster/directional{
+	dir = 1;
+	pixel_y = 31
+	},
 /turf/open/floor/plasteel/tech,
 /area/ship/engineering)
 "oJ" = (
@@ -1302,7 +1426,10 @@
 	pixel_x = -10;
 	pixel_y = 8
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/machinery/newscaster/directional{
+	pixel_y = -31
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/hallway/central)
 "oQ" = (
 /obj/structure/cable/cyan{
@@ -1332,7 +1459,7 @@
 	pixel_x = -6
 	},
 /obj/structure/dresser/wall/directional/west,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormtwo)
 "pi" = (
 /obj/structure/table/glass,
@@ -1343,7 +1470,10 @@
 	pixel_x = 6
 	},
 /obj/item/radio/intercom/wideband/directional/west,
-/turf/open/floor/suns/dark/plain,
+/obj/machinery/newscaster/directional{
+	pixel_y = -31
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "po" = (
 /obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning,
@@ -1362,9 +1492,11 @@
 "pE" = (
 /obj/machinery/suit_storage_unit/inherit,
 /obj/item/clothing/suit/space/hardsuit/syndi/cybersun,
-/obj/effect/turf_decal/siding/wood/corner/maple,
 /obj/machinery/light/directional/north,
-/turf/open/floor/suns/dark/plain,
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 4
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "pG" = (
 /turf/closed/wall/mineral/titanium,
@@ -1410,8 +1542,21 @@
 "qg" = (
 /obj/machinery/light/directional/south,
 /obj/structure/closet/firecloset/wall/directional/east,
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
+"qi" = (
+/obj/machinery/computer/cargo{
+	dir = 8;
+	icon_state = "computer-left"
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 5
+	},
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 5
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
 "qj" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ship/cargo)
@@ -1445,25 +1590,24 @@
 /turf/template_noop,
 /area/template_noop)
 "rb" = (
-/obj/machinery/modular_computer/console/preset/command,
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 10
+/obj/effect/turf_decal/siding/wood/corner/maple{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner{
+	dir = 4
 	},
 /obj/effect/turf_decal/siding/wood/maple{
-	dir = 1
+	dir = 8
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "rd" = (
-/obj/structure/table/glass,
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 9
+/obj/effect/turf_decal/siding/wood/corner/maple,
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner,
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 8
 	},
-/obj/effect/turf_decal/siding/wood/maple,
-/obj/item/radio/intercom/wideband/table{
-	pixel_y = -2
-	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "rf" = (
 /obj/structure/closet/cabinet{
@@ -1536,7 +1680,7 @@
 /obj/structure/sign/poster/contraband/cybersun_borg{
 	pixel_y = 30
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormtwo)
 "rl" = (
 /obj/structure/table/chem,
@@ -1568,7 +1712,7 @@
 	pixel_y = 1;
 	pixel_x = -1
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/hallway/central)
 "rp" = (
 /obj/machinery/light/directional/north,
@@ -1576,7 +1720,7 @@
 	pixel_y = 4
 	},
 /obj/machinery/oven,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "sq" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -1599,7 +1743,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
 "sO" = (
 /obj/effect/turf_decal/industrial/warning/fulltile{
@@ -1675,7 +1819,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "tG" = (
 /obj/machinery/door/firedoor/border_only{
@@ -1697,13 +1841,14 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 9
 	},
-/obj/item/kirbyplants{
-	icon_state = "plant-10";
-	pixel_y = 5;
-	pixel_x = -8
+/obj/structure/chair/stool,
+/obj/machinery/firealarm/directional/west{
+	pixel_y = 17
 	},
-/obj/machinery/firealarm/directional/west,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/item/radio/intercom/directional/west{
+	pixel_y = -5
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "tQ" = (
 /obj/structure/cable/cyan{
@@ -1841,11 +1986,13 @@
 	pixel_y = 1;
 	pixel_x = 11
 	},
-/obj/item/storage/box/modglasses{
-	pixel_y = -3;
-	pixel_x = -3
-	},
-/turf/open/floor/suns/dark/plain,
+/obj/item/reagent_containers/glass/beaker/large,
+/obj/item/reagent_containers/glass/beaker,
+/obj/item/reagent_containers/glass/beaker,
+/obj/item/plate/large,
+/obj/item/plate/large,
+/obj/item/storage/box/drinkingglasses,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "uF" = (
 /obj/effect/spawner/bunk_bed,
@@ -1856,13 +2003,17 @@
 	pixel_x = 4
 	},
 /obj/structure/dresser/wall/directional/east,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormthree)
 "uP" = (
-/obj/structure/chair/stool{
-	dir = 8
+/obj/structure/table/chem,
+/obj/structure/sink/chem{
+	name = "Mr. Sink";
+	pixel_y = 13;
+	pixel_x = -4;
+	dir = 4
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "va" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -1882,15 +2033,6 @@
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/ccommons)
-"vg" = (
-/obj/effect/turf_decal/corner/opaque/syndiered/border{
-	dir = 6
-	},
-/obj/effect/turf_decal/corner/opaque/syndiered/bordercorner{
-	dir = 1
-	},
-/turf/open/floor/plasteel/mono/white,
-/area/ship/security/armory)
 "vk" = (
 /obj/effect/turf_decal/trimline/opaque/cybersunteal/warning{
 	dir = 8
@@ -1920,19 +2062,6 @@
 "vv" = (
 /turf/closed/wall/mineral/titanium,
 /area/ship/engineering)
-"vD" = (
-/obj/structure/guncloset,
-/obj/item/gun/ballistic/automatic/smg/sidewinder/no_mag{
-	pixel_x = -7;
-	pixel_y = -8
-	},
-/obj/item/gun/ballistic/automatic/smg/cobra/no_mag,
-/obj/effect/turf_decal/corner/opaque/syndiered{
-	dir = 5
-	},
-/obj/machinery/light/directional/west,
-/turf/open/floor/plasteel/dark,
-/area/ship/security/armory)
 "wg" = (
 /obj/effect/turf_decal/corner/opaque/syndiered/border{
 	dir = 4
@@ -2057,7 +2186,7 @@
 /obj/structure/cable/cyan{
 	icon_state = "2-8"
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "xD" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -2102,6 +2231,15 @@
 "xR" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ship/crew/toilet)
+"yg" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 4
+	},
+/turf/open/floor/fancy/hatch/bamboo,
+/area/ship/crew/ccommons)
 "yn" = (
 /obj/machinery/door/airlock/hatch{
 	dir = 4;
@@ -2131,7 +2269,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer2{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "yJ" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
@@ -2144,21 +2282,10 @@
 "yT" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer2,
 /obj/structure/table/chem,
-/obj/structure/sink/chem{
-	name = "Mr. Sink";
-	pixel_y = 13;
-	pixel_x = 8;
-	dir = 8
+/obj/machinery/microwave{
+	pixel_y = 6
 	},
-/obj/item/cutting_board{
-	pixel_y = 7;
-	pixel_x = -4
-	},
-/obj/item/melee/knife/kitchen{
-	pixel_y = 7;
-	pixel_x = -4
-	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "yX" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -2198,12 +2325,12 @@
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/ccommons)
 "zA" = (
-/obj/machinery/fax/syndicate,
+/obj/machinery/fax/cybersun,
 /obj/structure/table/glass,
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 5
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "zB" = (
 /obj/effect/turf_decal/industrial/warning/fulltile{
@@ -2246,12 +2373,13 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 6
 	},
-/obj/machinery/computer/cargo{
-	dir = 4;
-	pixel_x = -3;
-	pixel_y = 5
+/obj/structure/table/glass,
+/obj/item/radio/intercom/table{
+	dir = 8;
+	pixel_x = -6;
+	pixel_y = 8
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "zM" = (
 /obj/machinery/washing_machine,
@@ -2267,14 +2395,14 @@
 	icon_state = "1-4"
 	},
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4,
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "AP" = (
 /obj/structure/bed/double,
 /obj/item/bedsheet/double/rd{
 	name = "regal bedsheet"
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "AT" = (
 /obj/machinery/door/airlock/external/glass,
@@ -2376,40 +2504,21 @@
 	pixel_x = 9;
 	pixel_y = -10
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "BU" = (
 /obj/structure/chair/sofa/red/corpo/left/directional/west,
 /obj/effect/turf_decal/siding/wood/mahogany{
 	dir = 4
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/obj/item/radio/intercom/directional/south,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
 "Cb" = (
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 9
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner{
+	dir = 8
 	},
-/obj/structure/closet/secure_closet/wall/directional/north{
-	icon_state = "solgov_wall";
-	name = "bridge locker";
-	req_access_txt = "19"
-	},
-/obj/item/binoculars{
-	pixel_y = 10;
-	pixel_x = 5
-	},
-/obj/item/megaphone/command{
-	pixel_x = -5;
-	pixel_y = 5
-	},
-/obj/item/radio/command{
-	pixel_x = 9
-	},
-/obj/item/melee/knife/switchblade{
-	pixel_x = -4;
-	pixel_y = -3
-	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "Cu" = (
 /obj/structure/closet/secure_closet/engineering_welding{
@@ -2444,38 +2553,6 @@
 	},
 /turf/open/floor/plasteel/tech/grid,
 /area/ship/engineering)
-"CD" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 4;
-	name = "grav couch";
-	desc = "A comfortable seat designed to support the pilot during high-g manuevers."
-	},
-/obj/structure/safe/floor{
-	number_of_tumblers = 3;
-	tumblers = list(22,9,62)
-	},
-/obj/item/gun/ballistic/automatic/pistol/himehabu/no_mag{
-	name = "PC-83 'Himejin'";
-	desc = "A limited production run of the 'Himehabu' catered towards Cybersun Executives. It has an engraving of two women kissing each other across the handle.";
-	pixel_y = -8;
-	pixel_x = -3
-	},
-/obj/item/ammo_box/magazine/m22lr_himehabu{
-	pixel_x = 13
-	},
-/obj/item/ammo_box/magazine/m22lr_himehabu{
-	pixel_x = 13
-	},
-/obj/item/ammo_box/magazine/m22lr_himehabu{
-	pixel_x = 13
-	},
-/obj/item/reagent_containers/food/drinks/bottle/sake/foxgirl{
-	pixel_x = 12
-	},
-/obj/item/folder/documents/syndicate/cybersun,
-/obj/item/reagent_containers/food/drinks/flask,
-/turf/open/floor/suns/dark/plain,
-/area/ship/bridge)
 "CE" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced/fulltile/shuttle,
@@ -2501,8 +2578,21 @@
 	dir = 1
 	},
 /obj/structure/closet/emcloset/wall/directional/east,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/machinery/light_switch{
+	pixel_y = 12;
+	pixel_x = 19;
+	dir = 8
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
+"Db" = (
+/obj/structure/closet/secure_closet/armorycage,
+/obj/effect/turf_decal/corner/opaque/syndiered{
+	dir = 5
+	},
+/obj/machinery/airalarm/directional/north,
+/turf/open/floor/plasteel/dark,
+/area/ship/security/armory)
 "Dg" = (
 /obj/structure/crate_shelf,
 /obj/effect/turf_decal/trimline/opaque/cybersunteal/line{
@@ -2546,7 +2636,25 @@
 /obj/effect/turf_decal/siding/wood/corner/bamboo{
 	dir = 4
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/obj/structure/table/chem,
+/obj/item/melee/knife/kitchen{
+	pixel_y = 7;
+	pixel_x = -4
+	},
+/obj/item/reagent_containers/condiment/soysauce,
+/obj/item/cutting_board{
+	pixel_y = 7;
+	pixel_x = -3
+	},
+/obj/item/reagent_containers/condiment/saltshaker{
+	pixel_x = 5;
+	pixel_y = -1
+	},
+/obj/item/reagent_containers/condiment/peppermill{
+	pixel_x = 10;
+	pixel_y = -1
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "DU" = (
 /obj/item/clothing/head/papersack/smiley{
@@ -2608,18 +2716,22 @@
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/ship/cargo)
 "DY" = (
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 5
+/obj/structure/chair/comfy/shuttle{
+	dir = 1;
+	name = "grav couch";
+	desc = "A comfortable seat designed to support the pilot during high-g manuevers."
 	},
-/turf/open/floor/suns/hatch/maple,
-/area/ship/bridge)
-"DZ" = (
-/obj/effect/turf_decal/corner/transparent/syndiered{
+/obj/effect/turf_decal/siding/wood/maple{
 	dir = 10
 	},
-/obj/effect/turf_decal/siding/black,
-/turf/open/floor/plasteel/mono/dark,
-/area/ship/hallway/central)
+/obj/effect/turf_decal/siding/wood/corner/maple{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner{
+	dir = 4
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
 "Ea" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ship/storage/eva)
@@ -2646,7 +2758,7 @@
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4{
 	dir = 8
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "El" = (
 /obj/effect/turf_decal/corner/opaque/cybersunteal/half{
@@ -2708,9 +2820,12 @@
 /area/ship/security/armory)
 "Fc" = (
 /obj/effect/turf_decal/siding/wood/bamboo{
-	dir = 5
+	dir = 4
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 8
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "Ff" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
@@ -2762,7 +2877,11 @@
 /obj/effect/turf_decal/trimline/transparent/syndiered/corner{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/maple,
+/obj/machinery/emergency_panel{
+	pixel_y = -7;
+	pixel_x = -8
+	},
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "FD" = (
 /obj/item/food/meat/slab/miras{
@@ -2837,7 +2956,8 @@
 	pixel_x = -7;
 	pixel_y = 11
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/item/storage/fancy/egg_box,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "FL" = (
 /obj/structure/cable/cyan{
@@ -2847,7 +2967,7 @@
 /obj/effect/turf_decal/siding/wood/bamboo{
 	dir = 1
 	},
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
 "GA" = (
 /obj/structure/catwalk/over/plated_catwalk/dark,
@@ -2916,7 +3036,7 @@
 "Hb" = (
 /obj/structure/chair/sofa/red/corpo/right/directional/east,
 /obj/item/radio/intercom/directional/west,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "Hc" = (
 /obj/structure/grille,
@@ -2930,6 +3050,19 @@
 	},
 /turf/open/floor/plating,
 /area/ship/engineering)
+"Hj" = (
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 5
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 5
+	},
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 8
+	},
+/obj/machinery/computer/crew,
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
 "Hl" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
 	dir = 10
@@ -2946,8 +3079,8 @@
 /obj/effect/turf_decal/trimline/opaque/cybersunteal/line{
 	dir = 5
 	},
-/obj/structure/closet/crate/trashcart,
 /obj/machinery/light/directional/south,
+/obj/structure/closet/crate/trashcart,
 /turf/open/floor/plasteel/mono,
 /area/ship/cargo)
 "Hx" = (
@@ -2972,7 +3105,7 @@
 	pixel_x = 6;
 	pixel_y = 2
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/hallway/central)
 "HF" = (
 /obj/machinery/power/apc/auto_name/directional/north,
@@ -2992,7 +3125,7 @@
 	pixel_y = 19;
 	pixel_x = -12
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormtwo)
 "HP" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters,
@@ -3084,11 +3217,16 @@
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/crew/ccommons)
 "Iq" = (
-/obj/structure/chair/stool{
-	dir = 1
-	},
 /obj/effect/turf_decal/siding/wood/bamboo,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner";
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner";
+	dir = 4
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "IM" = (
 /obj/machinery/light/directional/south,
@@ -3164,7 +3302,11 @@
 	name = "game card - 'Cosmic Dream'";
 	desc = "A game card for the game 'Cosmic Dream', developed by the Minele Collective in 503FS. The game details a highly set of levels, where the player is free to kill, sneak, sleep, and fornicate their way through the game. It reviewed poorly due to jank controls, but is well on its way to becoming a cult classic."
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/machinery/newscaster/directional{
+	dir = 8;
+	pixel_x = -31
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/dormthree)
 "JJ" = (
 /obj/structure/cable/cyan{
@@ -3186,6 +3328,16 @@
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4,
 /turf/open/floor/plasteel/patterned/brushed,
 /area/ship/crew/toilet)
+"JS" = (
+/obj/effect/turf_decal/corner/transparent/syndiered{
+	dir = 10
+	},
+/obj/effect/turf_decal/siding/black,
+/obj/machinery/computer/helm/viewscreen/directional{
+	pixel_y = -18
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/ship/hallway/central)
 "JX" = (
 /obj/structure/closet/crate/bin,
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
@@ -3200,6 +3352,34 @@
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/hallway/central)
+"JY" = (
+/obj/effect/turf_decal/corner/opaque/syndiered/border{
+	dir = 9
+	},
+/obj/structure/closet/wall/red/directional/west{
+	name = "ammo closet"
+	},
+/obj/item/stock_parts/cell/gun/cybersun{
+	pixel_x = 9;
+	pixel_y = 10
+	},
+/obj/item/stock_parts/cell/gun/cybersun{
+	pixel_x = 9;
+	pixel_y = 5
+	},
+/obj/item/stock_parts/cell/gun/cybersun{
+	pixel_x = 9
+	},
+/obj/item/storage/box/ammo/c215/long{
+	pixel_x = -8;
+	pixel_y = 5
+	},
+/obj/item/storage/box/ammo/c215/long{
+	pixel_x = -8;
+	pixel_y = -3
+	},
+/turf/open/floor/plasteel/mono/white,
+/area/ship/security/armory)
 "Kf" = (
 /obj/machinery/power/smes/shuttle/precharged,
 /obj/structure/window/reinforced,
@@ -3226,31 +3406,6 @@
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/hallway/central)
-"Kx" = (
-/obj/structure/table/glass,
-/obj/item/paper_bin{
-	pixel_x = 8;
-	pixel_y = 6
-	},
-/obj/item/pen{
-	pixel_y = 9;
-	pixel_x = 8
-	},
-/obj/effect/turf_decal/siding/wood/end/mahogany,
-/obj/machinery/button/door{
-	dir = 1;
-	pixel_y = -22;
-	pixel_x = -9;
-	name = "Window Control";
-	id = "fradb"
-	},
-/obj/machinery/light/small/directional/south,
-/obj/item/card/data/disk{
-	name = "game card - 'Hivecrawl'";
-	desc = "A controversial shooter released in 450FSC. The player takes the role of a trapped Ryuunosukan noblewoman attempting to escape from an underground xenofauna hive during the start of the Xenofauna infestation. Several minutemen companions featured, and the game was eventually developed into an animated series."
-	},
-/turf/open/floor/suns/dark/plain,
-/area/ship/crew/dorm/dormtwo)
 "Ky" = (
 /obj/structure/table/reinforced,
 /obj/effect/turf_decal/techfloor{
@@ -3269,18 +3424,17 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer2,
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/ship/cargo)
-"KM" = (
-/obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning,
-/obj/machinery/atmospherics/pipe/simple/violet/hidden{
-	dir = 4
-	},
-/turf/open/floor/engine/hull,
-/area/ship/external/dark)
 "KN" = (
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 6
+/obj/structure/chair/comfy/shuttle{
+	name = "grav couch";
+	desc = "A comfortable seat designed to support the pilot during high-g manuevers."
 	},
-/turf/open/floor/suns/hatch/maple,
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 9
+	},
+/obj/effect/turf_decal/siding/wood/corner/maple,
+/obj/effect/turf_decal/trimline/transparent/syndiered/corner,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "KT" = (
 /obj/structure/cable/cyan{
@@ -3336,7 +3490,7 @@
 	pixel_x = -12;
 	pixel_y = 19
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "LG" = (
 /obj/machinery/power/smes/shuttle/precharged,
@@ -3356,10 +3510,6 @@
 /turf/open/floor/plating,
 /area/ship/engineering)
 "LH" = (
-/obj/machinery/computer/helm{
-	dir = 8;
-	icon_state = "computer-middle"
-	},
 /obj/effect/turf_decal/trimline/transparent/syndiered/line{
 	dir = 8
 	},
@@ -3369,7 +3519,11 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 4
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/machinery/computer/helm{
+	dir = 8;
+	icon_state = "computer-middle"
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "LN" = (
 /turf/closed/wall/mineral/titanium,
@@ -3400,7 +3554,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4,
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/hallway/central)
 "Nb" = (
 /obj/effect/turf_decal/corner/transparent/syndiered/three_quarters{
@@ -3419,27 +3573,6 @@
 "ND" = (
 /turf/closed/wall/mineral/titanium,
 /area/ship/security/armory)
-"NU" = (
-/obj/structure/table/glass,
-/obj/item/kirbyplants{
-	icon_state = "plant-22";
-	pixel_y = 12;
-	name = "Mr. Shrub"
-	},
-/obj/item/reagent_containers/food/drinks/bottle/sake/foxgirl{
-	pixel_x = -11;
-	pixel_y = 5
-	},
-/obj/item/reagent_containers/food/drinks/drinkingglass/shotglass{
-	pixel_x = 12;
-	pixel_y = 12
-	},
-/obj/item/reagent_containers/food/drinks/drinkingglass/shotglass{
-	pixel_x = 12;
-	pixel_y = 6
-	},
-/turf/open/floor/suns/dark/plain,
-/area/ship/crew/ccommons)
 "Oa" = (
 /obj/machinery/power/apc/auto_name/directional/north,
 /obj/structure/cable/cyan{
@@ -3494,20 +3627,34 @@
 /obj/structure/table/glass,
 /obj/effect/turf_decal/siding/wood/corner/maple,
 /obj/machinery/airalarm/directional/west,
-/obj/item/bodycamera{
-	pixel_x = -8;
-	pixel_y = 8
-	},
-/obj/item/bodycamera{
-	pixel_x = -8;
-	pixel_y = 1
-	},
 /obj/item/modular_computer/laptop/preset/civilian{
-	pixel_x = 9;
-	pixel_y = 9
+	pixel_y = 4;
+	pixel_x = 1
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/item/bodycamera{
+	pixel_x = 9;
+	pixel_y = 23
+	},
+/obj/item/bodycamera{
+	pixel_y = 23;
+	pixel_x = 1
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
+"OT" = (
+/obj/machinery/suit_storage_unit/inherit/locked{
+	req_access_txt = "1"
+	},
+/obj/item/clothing/suit/space/hardsuit/stealth/cybersun,
+/obj/item/clothing/mask/gas/cybersun,
+/obj/effect/turf_decal/corner/opaque/syndiered{
+	dir = 6
+	},
+/obj/structure/sign/poster/contraband/bulldog{
+	pixel_y = 32
+	},
+/turf/open/floor/plasteel/dark,
+/area/ship/security/armory)
 "OV" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/ship/crew/cryo)
@@ -3529,40 +3676,41 @@
 	pixel_y = 19;
 	pixel_x = 11
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/dormthree)
 "Pi" = (
-/obj/machinery/emergency_panel/dark{
-	pixel_x = -7;
-	pixel_y = -8
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 5
 	},
-/turf/open/floor/suns/dark/plain,
+/obj/effect/turf_decal/siding/wood/bamboo{
+	icon_state = "siding_wood_corner";
+	dir = 8
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
-"PO" = (
-/obj/effect/turf_decal/corner/opaque/syndiered/border{
-	dir = 9
+"Pw" = (
+/obj/structure/closet/secure_closet/wall/directional/north{
+	icon_state = "solgov_wall";
+	name = "bridge locker";
+	req_access_txt = "19"
 	},
-/obj/structure/closet/wall/red/directional/west{
-	name = "ammo closet"
+/obj/item/binoculars{
+	pixel_y = 10;
+	pixel_x = 5
 	},
-/obj/item/storage/box/ammo/c45_ap{
-	pixel_x = 1;
-	pixel_y = -8
+/obj/item/radio/command{
+	pixel_x = 9
 	},
-/obj/item/storage/box/ammo/c45_ap{
-	pixel_x = -7;
-	pixel_y = -8
+/obj/item/megaphone/command{
+	pixel_x = -5;
+	pixel_y = 5
 	},
-/obj/item/storage/box/ammo/c57x39/ap{
-	pixel_x = -7;
-	pixel_y = 7
+/obj/item/melee/knife/switchblade{
+	pixel_x = -4;
+	pixel_y = -3
 	},
-/obj/item/storage/box/ammo/c57x39/ap{
-	pixel_x = -1;
-	pixel_y = 7
-	},
-/turf/open/floor/plasteel/mono/white,
-/area/ship/security/armory)
+/turf/open/floor/fancy/hatch/maple,
+/area/ship/bridge)
 "PS" = (
 /obj/machinery/modular_computer/console/preset/civilian{
 	dir = 4
@@ -3574,7 +3722,7 @@
 	pixel_x = -27
 	},
 /obj/item/radio/intercom/directional/north,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/dormthree)
 "PW" = (
 /obj/structure/chair/bench/blue/directional/west{
@@ -3621,7 +3769,7 @@
 /area/ship/engineering)
 "Rr" = (
 /obj/structure/chair/sofa/red/corpo/left/directional/south,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "Rs" = (
 /obj/structure/grille,
@@ -3666,6 +3814,10 @@
 	dir = 6
 	},
 /obj/item/radio/intercom/directional/east,
+/obj/machinery/recharger{
+	pixel_x = -6;
+	pixel_y = 4
+	},
 /turf/open/floor/plasteel/dark,
 /area/ship/security/armory)
 "RD" = (
@@ -3730,7 +3882,13 @@
 	pixel_y = -1;
 	pixel_x = -1
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
+/area/ship/crew/ccommons)
+"RU" = (
+/obj/effect/turf_decal/siding/wood/bamboo{
+	dir = 9
+	},
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "RV" = (
 /obj/effect/turf_decal/isf_small{
@@ -3743,7 +3901,7 @@
 /area/ship/engineering)
 "Si" = (
 /obj/structure/aquarium/cirrus,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "Sy" = (
 /obj/effect/turf_decal/trimline/opaque/cybersunteal/line{
@@ -3799,15 +3957,18 @@
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "Tc" = (
-/obj/structure/closet/crate/engineering{
-	name = "uranium crate"
+/obj/machinery/power/apc/auto_name/directional/south,
+/obj/machinery/light_switch{
+	dir = 1;
+	pixel_x = -12;
+	pixel_y = -16
 	},
-/obj/item/stack/sheet/mineral/uranium/twenty,
-/turf/open/floor/plasteel/patterned/grid/dark,
-/area/ship/cargo)
+/obj/structure/cable/cyan,
+/turf/open/floor/fancy/hatch/maple,
+/area/ship/bridge)
 "Ti" = (
 /obj/effect/turf_decal/isf_small/right,
 /turf/open/floor/engine/hull,
@@ -3824,11 +3985,11 @@
 /obj/item/pen,
 /obj/item/folder/red,
 /obj/item/folder/red,
-/obj/effect/turf_decal/siding/wood/corner/maple{
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/siding/wood/maple{
 	dir = 4
 	},
-/obj/machinery/light/directional/south,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "Ty" = (
 /obj/structure/chair/comfy/shuttle{
@@ -3838,7 +3999,7 @@
 /obj/effect/turf_decal/siding/wood/maple{
 	dir = 5
 	},
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "TU" = (
 /obj/machinery/door/airlock/external/glass,
@@ -3855,11 +4016,18 @@
 /turf/open/floor/plasteel/tech,
 /area/ship/storage/eva)
 "TV" = (
-/obj/effect/turf_decal/siding/wood/bamboo{
-	dir = 8
+/obj/structure/table/glass,
+/obj/item/reagent_containers/condiment/tiris_sele{
+	pixel_x = -1;
+	pixel_y = 2
 	},
-/obj/structure/extinguisher_cabinet/directional/west,
-/turf/open/floor/suns/hatch/bamboo,
+/obj/item/food/tiris_fondue{
+	pixel_y = 12
+	},
+/obj/machinery/computer/security/telescreen/entertainment/wall/beige/directional/west{
+	pixel_x = -26
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "TW" = (
 /turf/open/floor/plasteel/dark,
@@ -3882,6 +4050,17 @@
 /obj/item/clothing/mask/gas/cybersun,
 /turf/open/floor/plasteel/patterned/grid/dark,
 /area/ship/storage/eva)
+"Up" = (
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled/warning,
+/obj/machinery/atmospherics/pipe/simple/violet/hidden{
+	dir = 4
+	},
+/obj/machinery/porta_turret/ship/cybersun{
+	id = "fractus_grid"
+	},
+/obj/effect/turf_decal/trimline/opaque/syndiered/filled,
+/turf/open/floor/engine/hull,
+/area/ship/external/dark)
 "UE" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer4,
 /obj/effect/turf_decal/corner/opaque/syndiered/border{
@@ -3892,7 +4071,7 @@
 /area/ship/security/armory)
 "UV" = (
 /obj/structure/chair/stool,
-/turf/open/floor/suns/hatch/bamboo,
+/turf/open/floor/fancy/hatch/bamboo,
 /area/ship/crew/ccommons)
 "UZ" = (
 /obj/structure/window/reinforced/fulltile/shuttle,
@@ -3924,10 +4103,39 @@
 /turf/open/floor/plasteel/dark,
 /area/ship/engineering)
 "Vx" = (
-/obj/effect/turf_decal/trimline/transparent/syndiered/line{
-	dir = 4
+/turf/open/floor/fancy/hatch/maple,
+/area/ship/bridge)
+"Vy" = (
+/obj/structure/guncloset,
+/obj/effect/turf_decal/corner/opaque/syndiered{
+	dir = 5
 	},
-/turf/open/floor/suns/hatch/maple,
+/obj/machinery/light/directional/west,
+/obj/item/gun/ballistic/cs_gauss/convergence/no_mag{
+	pixel_y = -7
+	},
+/obj/item/gun/energy/cybersun/lorentz/impactor/empty_cell{
+	pixel_x = -4;
+	pixel_y = 5
+	},
+/turf/open/floor/plasteel/dark,
+/area/ship/security/armory)
+"VF" = (
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 6
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 6
+	},
+/obj/effect/turf_decal/siding/wood/corner/maple{
+	dir = 1
+	},
+/obj/structure/table/glass,
+/obj/machinery/turretid/ship{
+	pixel_y = 3;
+	id = "fractus_grid"
+	},
+/turf/open/floor/fancy/dark/plain,
 /area/ship/bridge)
 "VI" = (
 /obj/machinery/power/smes/shuttle/precharged,
@@ -3963,8 +4171,22 @@
 /obj/effect/turf_decal/siding/wood/mahogany{
 	dir = 5
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/hallway/central)
+"VW" = (
+/obj/machinery/suit_storage_unit/inherit/locked{
+	req_access_txt = "1"
+	},
+/obj/item/clothing/suit/space/hardsuit/stealth/cybersun,
+/obj/item/clothing/mask/gas/cybersun,
+/obj/effect/turf_decal/corner/opaque/syndiered{
+	dir = 6
+	},
+/obj/structure/sign/poster/contraband/c20r{
+	pixel_x = 32
+	},
+/turf/open/floor/plasteel/dark,
+/area/ship/security/armory)
 "Wl" = (
 /turf/open/floor/engine/hull,
 /area/ship/external/dark)
@@ -3990,7 +4212,7 @@
 /obj/machinery/atmospherics/pipe/simple/scrubbers/hidden/layer4{
 	dir = 9
 	},
-/turf/open/floor/suns/hatch/maple,
+/turf/open/floor/fancy/hatch/maple,
 /area/ship/bridge)
 "WC" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -4058,6 +4280,10 @@
 /obj/structure/cable/cyan{
 	icon_state = "4-8"
 	},
+/obj/item/radio/intercom/directional/south{
+	dir = 1;
+	pixel_y = 31
+	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/hallway/central)
 "WR" = (
@@ -4122,7 +4348,7 @@
 	pixel_y = 17;
 	pixel_x = 7
 	},
-/turf/open/floor/suns/hatch/mahogany,
+/turf/open/floor/fancy/hatch/mahogany,
 /area/ship/crew/dorm/captain)
 "Xz" = (
 /obj/effect/turf_decal/corner/transparent/syndiered{
@@ -4143,21 +4369,6 @@
 /obj/machinery/firealarm/directional/north,
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/hallway/central)
-"XL" = (
-/obj/machinery/suit_storage_unit/inherit/locked{
-	req_access_txt = "1"
-	},
-/obj/item/clothing/suit/space/hardsuit/stealth/cybersun,
-/obj/item/clothing/mask/gas/cybersun,
-/obj/effect/turf_decal/corner/opaque/syndiered{
-	dir = 6
-	},
-/obj/structure/sign/poster/contraband/c20r{
-	pixel_x = 32;
-	pixel_y = 0
-	},
-/turf/open/floor/plasteel/dark,
-/area/ship/security/armory)
 "XO" = (
 /obj/machinery/power/ship_gravity,
 /obj/structure/cable/cyan{
@@ -4166,6 +4377,35 @@
 /obj/effect/turf_decal/box/white,
 /turf/open/floor/plasteel/tech/grid,
 /area/ship/engineering)
+"XT" = (
+/obj/structure/table/glass,
+/obj/item/paper_bin{
+	pixel_x = 8;
+	pixel_y = 6
+	},
+/obj/item/pen{
+	pixel_y = 9;
+	pixel_x = 8
+	},
+/obj/effect/turf_decal/siding/wood/end/mahogany,
+/obj/machinery/button/door{
+	dir = 1;
+	pixel_y = -22;
+	pixel_x = -9;
+	name = "Window Control";
+	id = "fradb"
+	},
+/obj/machinery/light/small/directional/south,
+/obj/item/card/data/disk{
+	name = "game card - 'Hivecrawl'";
+	desc = "A controversial shooter released in 450FSC. The player takes the role of a trapped Ryuunosukan noblewoman attempting to escape from an underground xenofauna hive during the start of the Xenofauna infestation. Several minutemen companions featured, and the game was eventually developed into an animated series."
+	},
+/obj/machinery/newscaster/directional{
+	dir = 4;
+	pixel_x = 31
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/crew/dorm/dormtwo)
 "Ym" = (
 /obj/effect/turf_decal/corner/opaque/cybersunteal/half{
 	dir = 8
@@ -4189,7 +4429,7 @@
 /area/ship/engineering)
 "Yz" = (
 /obj/structure/chair/sofa/red/corpo/directional/south,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "YA" = (
 /obj/effect/turf_decal/siding/black{
@@ -4261,6 +4501,19 @@
 	},
 /turf/open/floor/plasteel/mono/dark,
 /area/ship/hallway/central)
+"Zq" = (
+/obj/machinery/modular_computer/console/preset/command{
+	dir = 8;
+	icon_state = "computer-right"
+	},
+/obj/effect/turf_decal/trimline/transparent/syndiered/line{
+	dir = 6
+	},
+/obj/effect/turf_decal/siding/wood/maple{
+	dir = 6
+	},
+/turf/open/floor/fancy/dark/plain,
+/area/ship/bridge)
 "Zu" = (
 /obj/effect/turf_decal/siding/wood/mahogany{
 	dir = 1
@@ -4290,7 +4543,7 @@
 	name = "Mr. Seal Of Approval"
 	},
 /obj/machinery/light/small/directional/west,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/dorm/captain)
 "ZG" = (
 /obj/machinery/griddle{
@@ -4299,8 +4552,7 @@
 /obj/structure/sign/poster/contraband/diet_guide{
 	pixel_x = 28
 	},
-/obj/machinery/firealarm/directional/north,
-/turf/open/floor/suns/dark/plain,
+/turf/open/floor/fancy/dark/plain,
 /area/ship/crew/ccommons)
 "ZW" = (
 /obj/structure/chair/handrail{
@@ -4405,7 +4657,7 @@ wY
 qI
 "}
 (5,1,1) = {"
-xe
+hQ
 cI
 VI
 ql
@@ -4423,7 +4675,7 @@ zB
 ox
 dn
 cI
-KM
+Up
 qI
 "}
 (6,1,1) = {"
@@ -4519,7 +4771,7 @@ qI
 qI
 mZ
 CN
-Tc
+jA
 bx
 Sy
 mZ
@@ -4569,7 +4821,7 @@ wL
 no
 RI
 fj
-DZ
+JS
 Ea
 sX
 sX
@@ -4650,10 +4902,10 @@ qI
 qI
 qI
 ND
-vD
-PO
+Vy
+JY
 Eb
-iL
+cV
 Rz
 tw
 Zf
@@ -4662,7 +4914,7 @@ eQ
 mG
 bI
 gx
-Kx
+XT
 bI
 qI
 qI
@@ -4672,7 +4924,7 @@ qI
 qI
 qI
 ND
-bs
+Db
 UE
 lw
 qw
@@ -4695,7 +4947,7 @@ qI
 qI
 ND
 aj
-vg
+ii
 en
 fb
 Fa
@@ -4716,11 +4968,11 @@ qI
 qI
 qI
 ND
-hW
+OT
 Id
 RA
 Id
-XL
+VW
 ND
 GS
 Qe
@@ -4850,10 +5102,10 @@ qI
 qI
 CE
 Yz
-tx
-UV
-RT
-Iq
+RU
+iK
+fG
+iS
 va
 et
 HP
@@ -4874,7 +5126,7 @@ CE
 Rr
 tx
 UV
-NU
+RT
 iS
 xD
 Mj
@@ -4894,9 +5146,9 @@ qI
 qI
 CE
 kq
-tx
-UV
 je
+ik
+ik
 Iq
 va
 Lq
@@ -4916,7 +5168,7 @@ qI
 qI
 CE
 Si
-Fc
+eg
 DR
 uP
 mW
@@ -4940,7 +5192,7 @@ eD
 rp
 Pi
 Fc
-ik
+yg
 ec
 va
 ib
@@ -4980,7 +5232,7 @@ qI
 qI
 qI
 po
-xe
+ca
 eD
 Ff
 Ff
@@ -4992,7 +5244,7 @@ Ff
 Rx
 Rx
 Rs
-po
+ab
 xe
 qI
 qI
@@ -5049,13 +5301,13 @@ qI
 xe
 qI
 SR
-Ff
+Pw
 Cb
 Ft
 xx
 Tb
 aS
-Ff
+Tc
 SR
 qI
 po
@@ -5070,15 +5322,15 @@ qI
 qI
 xe
 qI
-qI
 ud
+Hj
 DY
 Vx
 Vx
 Vx
 KN
+kS
 ud
-qI
 qI
 po
 qI
@@ -5092,15 +5344,15 @@ qI
 qI
 qI
 qI
-qI
 ud
 ud
+om
 rb
-CD
+ie
 rd
+VF
 ud
 ud
-qI
 qI
 qI
 qI
@@ -5115,13 +5367,13 @@ qI
 qI
 qI
 qI
-qI
+GB
 ud
-ud
+qi
 LH
+Zq
 ud
-ud
-qI
+GB
 qI
 qI
 qI
@@ -5138,11 +5390,11 @@ qI
 qI
 qI
 qI
-qI
 GB
 GB
 GB
-qI
+GB
+GB
 qI
 qI
 qI

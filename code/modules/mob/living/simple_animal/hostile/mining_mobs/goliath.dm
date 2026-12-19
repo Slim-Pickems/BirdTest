@@ -81,6 +81,9 @@
 	var/tturf = get_turf(target)
 	if(!isturf(tturf))
 		return
+	//no tentacles if the target is space or the goliath is.
+	if(isspaceturf(tturf) || isspaceturf(loc))
+		return
 	if(get_dist(src, target) <= 7)//Screen range check, so you can't get tentacle'd offscreen
 		visible_message(span_warning("[src] digs its tentacles under [target]!"))
 		new tentacle_type(tturf, src ,TRUE)
@@ -112,7 +115,7 @@
 /mob/living/simple_animal/hostile/asteroid/goliath/Aggro()
 	vision_range = aggro_vision_range
 	handle_preattack()
-	if(icon_state != icon_aggro)
+	if(icon_state != icon_aggro && stat != DEAD)
 		icon_state = icon_aggro
 
 /mob/living/simple_animal/hostile/asteroid/goliath/pup
@@ -174,16 +177,16 @@
 		return
 	charging = TRUE
 	revving_charge = TRUE
-	walk(src, 0)
+	GLOB.move_manager.stop_looping(src)
 	setDir(dir)
 	var/obj/effect/temp_visual/decoy/D = new /obj/effect/temp_visual/decoy(loc,src)
 	animate(D, alpha = 0, color = "#FF0000", transform = matrix()*2, time = 3)
 	SLEEP_CHECK_DEATH(delay)
 	revving_charge = FALSE
 	var/movespeed = 0.7
-	walk_towards(src, T, movespeed)
+	GLOB.move_manager.home_onto(src, T, movespeed)
 	SLEEP_CHECK_DEATH(get_dist(src, T) * movespeed)
-	walk(src, 0) // cancel the movement
+	GLOB.move_manager.stop_looping(src) // cancel the movement
 	charging = FALSE
 
 /mob/living/simple_animal/hostile/asteroid/goliath/beast/Bump(atom/A)
@@ -194,7 +197,7 @@
 /mob/living/simple_animal/hostile/asteroid/goliath/beast/proc/wall_slam(atom/A)
 	charging = FALSE
 	Stun(100, TRUE, TRUE)
-	walk(src, 0)		// Cancel the movement
+	GLOB.move_manager.stop_looping(src)		// Cancel the movement
 	if(ismineralturf(A))
 		var/turf/closed/mineral/M = A
 		if(M.mineralAmt < 7)
@@ -296,6 +299,8 @@
 	var/difficulty = 3
 
 /obj/effect/temp_visual/goliath_tentacle/Initialize(mapload, mob/living/new_spawner,recursive = FALSE)
+	if(isspaceturf(loc))
+		return INITIALIZE_HINT_QDEL
 	. = ..()
 	flick(wiggle,src)
 	for(var/obj/effect/temp_visual/goliath_tentacle/T in loc)
@@ -415,9 +420,9 @@
 	else
 		visible_message(span_warning("[src] expels it's matter, releasing a spray of crystalline shards!"))
 		playsound(loc, 'sound/effects/bamf.ogg', 100, TRUE)
-		shoot_projectile(Get_Angle(src,target) + 10)
-		shoot_projectile(Get_Angle(src,target))
-		shoot_projectile(Get_Angle(src,target) - 10)
+		shoot_projectile(get_angle(src,target) + 10)
+		shoot_projectile(get_angle(src,target))
+		shoot_projectile(get_angle(src,target) - 10)
 
 /mob/living/simple_animal/hostile/asteroid/goliath/beast/ancient/crystal/proc/spray_of_crystals()
 	spiral_attack_inprogress = TRUE

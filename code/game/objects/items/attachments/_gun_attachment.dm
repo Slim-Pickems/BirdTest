@@ -14,6 +14,7 @@
 	//basically so the fire select shows the right icon
 	var/underbarrel_prefix = ""
 	var/has_safety = TRUE
+	bad_type = /obj/item/attachment/gun
 
 /obj/item/attachment/gun/Initialize(mapload, spawn_empty = FALSE)
 	. = ..()
@@ -48,8 +49,7 @@
 /obj/item/attachment/gun/on_fire_gun(obj/item/gun/gun, mob/living/user, atom/target, flag, params)
 	var/list/modifiers = params2list(params)
 	if(LAZYACCESS(modifiers, RIGHT_CLICK))
-		INVOKE_ASYNC(attached_gun, TYPE_PROC_REF(/obj/item/gun, fire_gun), target, user, flag, params)
-		attached_gun.process_fire(target,user,TRUE)
+		INVOKE_ASYNC(attached_gun, TYPE_PROC_REF(/obj/item/gun, try_fire_gun), target, user, flag, params)
 		return COMPONENT_CANCEL_GUN_FIRE
 
 /obj/item/attachment/gun/unique_action(mob/living/user)
@@ -78,5 +78,3 @@
 
 /obj/item/attachment/gun/on_alt_click(obj/item/gun/gun, mob/user, list/examine_list)
 	return FALSE
-
-

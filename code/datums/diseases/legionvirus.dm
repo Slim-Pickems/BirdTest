@@ -2,7 +2,7 @@
 	name = "Legion Infection"
 	max_stages = 5
 	spread_flags = DISEASE_SPREAD_NON_CONTAGIOUS
-	cure_text = "Surgically removing the skull from the patient's chest; applications of spaceacillin or synaptizine can delay onset of the infection."
+	cure_text = "Surgically removing the skull from the patient's chest; applications of broad-spectrum antibiotics or synaptizine can delay onset of the infection."
 	agent = "Legion skull"
 	viable_mobtypes = list(/mob/living/carbon/human)
 	visibility_flags = 0
@@ -47,10 +47,7 @@
 		to_chat(affected_mob, pick(stage5))
 	H.visible_message(span_warning("[H] suddenly collapses, a pallid grey mass bursting from their body!"))
 	var/mob/living/simple_animal/hostile/asteroid/hivelord/legion/L
-	if(HAS_TRAIT(H, TRAIT_DWARF)) //dwarf legions aren't just fluff!
-		L = new /mob/living/simple_animal/hostile/asteroid/hivelord/legion/dwarf(H.loc)
-	else
-		L = new(H.loc)
+	L = new(H.loc)
 	H.death()
 	H.adjustBruteLoss(1000)
 	L.stored_mob = H
